@@ -1,5 +1,8 @@
 # Versions — meme-sol-futures
 
+## 0.24.0 — 2026-12-10
+- HEALTHBOT moved in as its own deal: healthbot/ (README, DECISIONS D-001..D-006, notes 001-007, explainer decks v1.0.0 + v1.1.0, PDFs). Separate from futures / Golden Ticket / ACM; here because its health-only Solana coin is crypto. Copied from pma-fda-trace/secure-comms/ (kept there, marked superseded). New notes 006 (math explainers) + 007 (partners, concept, payments decisions).
+
 ## 0.23.0 — 2026-08-12
 - GOLDEN TICKET AUTO-TWEET LIVE: golden_ticket/tweet_top10.py renders a Top-10 PNG (headless Chrome), writes a movement caption, posts image + text to @AladdinsCastleM via X API v2 with OAuth 2.0 user tokens (PKCE-authorized with tweet.write/media.write/offline.access; auto-refresh persists rotated tokens to gitignored .x.env). First live post: tweet 2089487215931892100
 - POLICY: post ONLY when the Top-10 Peerage changed since the previous checkpoint; crons at 12:03 AM + 12:03 PM ET (3 min after each checkpoint)
